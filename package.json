@@ -1,0 +1,12 @@
+{
+  "name": "safari-vazirmatn-rtl",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Offline Vazirmatn font and intelligent RTL direction for Safari webpages",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check extension/core.js && node --check extension/content.js && node --check extension/popup/popup.js && zsh -n scripts/install-local.sh && zsh -n scripts/uninstall-local.sh && node test/run-tests.js",
+    "test": "node test/run-tests.js",
+    "validate": "node scripts/validate-extension.js"
+  }
+}

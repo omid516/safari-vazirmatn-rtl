@@ -1,0 +1,62 @@
+@font-face {
+  font-family: "Vazirmatn Popup";
+  src: url("../fonts/vazirmatn-arabic-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Vazirmatn Popup";
+  src: url("../fonts/vazirmatn-arabic-600-normal.woff2") format("woff2");
+  font-weight: 600;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  width: 310px;
+  color: #1d1d1f;
+  background: #f8f8fa;
+  font-family: "Vazirmatn Popup", -apple-system, sans-serif;
+}
+main { padding: 16px; }
+header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.logo {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: white;
+  background: linear-gradient(135deg, #6246ea, #8a5cf6);
+  border-radius: 12px;
+  font-size: 25px;
+  font-weight: 600;
+}
+h1 { margin: 0; font-size: 17px; }
+header p { margin: 2px 0 0; color: #73737a; font-size: 12px; direction: ltr; text-align: right; }
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 8px 2px;
+  border-top: 1px solid #e5e5e9;
+  font-size: 14px;
+}
+input[type="checkbox"] { width: 18px; height: 18px; accent-color: #6246ea; }
+.status {
+  margin-top: 10px;
+  padding: 9px 11px;
+  color: #3b2b7a;
+  background: #ede8ff;
+  border-radius: 9px;
+  font-size: 12px;
+}
+.privacy {
+  margin: 10px 2px 0;
+  color: #77777e;
+  font-size: 11px;
+  line-height: 1.7;
+}
